@@ -30,9 +30,15 @@ import {
 // ==========================================
 // KONFIGURASI & INISIALISASI FIREBASE
 // ==========================================
-const firebaseConfig = typeof __firebase_config !== 'undefined' 
-  ? JSON.parse(__firebase_config) 
-  : { apiKey: "demo", authDomain: "demo.firebaseapp.com", projectId: "demo" };
+const firebaseConfig = {
+  apiKey: "AIzaSyAPn_qmaWMFB7mqr5LCt7gWKNR3hrNCXTw",
+  authDomain: "ambajoki-26832.firebaseapp.com",
+  projectId: "ambajoki-26832",
+  storageBucket: "ambajoki-26832.firebasestorage.app",
+  messagingSenderId: "750832641428",
+  appId: "1:750832641428:web:5ec8614b8f995586a31b81",
+  measurementId: "G-6LE77W9HFT"
+};
 
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
